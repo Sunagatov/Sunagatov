@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="154" viewBox="0 0 1330 154" role="img" aria-labelledby="title desc"><title id="title">Lexora</title><desc id="desc">An open book with rising multilingual flashcards, a bookmark and a fountain pen.</desc>
+<style>
+@keyframes float{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}
+@keyframes tw{0%,100%{opacity:.68}48%{opacity:.97}}
+@keyframes glide{0%,100%{transform:translate(-6px,2px) rotate(-1deg)}48%{transform:translate(5px,-3px) rotate(1deg)}}
+@keyframes rain{from{transform:translateY(-170px)}to{transform:translateY(180px)}}
+@keyframes type{0%,4%{opacity:.58}18%,71%{opacity:1}83%,100%{opacity:.6}}
+@keyframes pulse{0%,100%{transform:scale(.96)}47%{transform:scale(1.03)}}
+@keyframes dash{to{stroke-dashoffset:-48}}
+@keyframes ring{0%,45%,74%,100%{transform:rotate(0)}51%,62%{transform:rotate(-8deg)}56%,68%{transform:rotate(11deg)}}
+@keyframes ice{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(1px,3px) rotate(-3deg)}}
+@keyframes steam{0%{opacity:0;transform:translateY(5px)}35%{opacity:1}100%{opacity:0;transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes select{0%,59%,89%,100%{transform:translate(3px,2px)}70%,78%{transform:translate(-5px,-3px)}}
+.float{animation:float 6.80s ease-in-out infinite}.tw{animation:tw 5.10s ease-in-out infinite}.glide{animation:glide 8.50s ease-in-out infinite}.rain{animation:rain 17.00s linear infinite}.ring{animation:ring 6.80s ease-in-out infinite}.flow{animation:dash 5.10s linear infinite}.pulse{animation:pulse 6.80s ease-in-out infinite}.step{animation:type 8.50s ease-in-out infinite}.ice{animation:ice 6.80s ease-in-out infinite}.steam{animation:steam 4.25s ease-out infinite}.spin{animation:spin 64.60s linear infinite}.select{animation:select 6.80s ease-in-out infinite}
+.rain{opacity:.60}
+ @media(max-width:620px){.type-label{transform:scale(1.25);transform-origin:36px 37px}.name{font-size:68px;transform:translateY(8px)}}
+ @media(max-width:390px){.type-label{display:none}.name{font-size:83px;transform:translateY(-6px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="crop"><rect width="1330" height="154" rx="18"/></clipPath>
+<linearGradient id="bg" x2="1" y2="0.12"><stop offset="0.000" stop-color="#17213e"/><stop offset="0.333" stop-color="#153958"/><stop offset="0.667" stop-color="#235779"/><stop offset="1.000" stop-color="#203656"/></linearGradient>
+<linearGradient id="shade" x2="0.8" y2="0.9"><stop offset="0.000" stop-color="#17213e"/><stop offset="1.000" stop-color="#153958"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#76ebdb" stop-opacity=".36"/><stop offset="1" stop-color="#76ebdb" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#crop)">
+<rect x="0" y="0" width="1330" height="154" rx="0" fill="url(#bg)" />
+<g transform="translate(370 0) rotate(0) scale(1)" >
+<ellipse cx="764" cy="71" rx="308" ry="172" fill="url(#halo)" />
+<ellipse cx="942" cy="129" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".6"/>
+<ellipse cx="550" cy="49" rx="1" ry="1" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="745" cy="13" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".7"/>
+<ellipse cx="541" cy="74" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".4"/>
+<ellipse cx="690" cy="142" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".3"/>
+<ellipse cx="214" cy="127" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="534" cy="12" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="571" cy="125" rx="1" ry="1" fill="#76ebdb" opacity=".7"/>
+<ellipse cx="738" cy="116" rx="1" ry="1" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="432" cy="22" rx="1" ry="1" fill="#76ebdb" opacity=".6"/>
+<ellipse cx="686" cy="19" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="338" cy="44" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".6"/>
+<ellipse cx="315" cy="66" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="639" cy="138" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="949" cy="15" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="480" cy="149" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="330" cy="82" rx="1" ry="1" fill="#76ebdb" opacity=".3"/>
+<ellipse cx="179" cy="127" rx="1" ry="1" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="261" cy="121" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="317" cy="145" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".4"/>
+<ellipse cx="904" cy="1" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".2"/>
+<ellipse cx="873" cy="87" rx="1" ry="1" fill="#76ebdb" opacity=".4"/>
+<ellipse cx="151" cy="109" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".6"/>
+<ellipse cx="413" cy="17" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".4"/>
+<ellipse cx="591" cy="137" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".3"/>
+<ellipse cx="363" cy="70" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="607" cy="141" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".7"/>
+<ellipse cx="951" cy="149" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="614" cy="34" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".7"/>
+<ellipse cx="552" cy="59" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="123" cy="129" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="953" cy="72" rx="1.3" ry="1.3" fill="#76ebdb" opacity=".8"/>
+<ellipse cx="731" cy="116" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".5"/>
+<ellipse cx="942" cy="85" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".7"/>
+<ellipse cx="781" cy="8" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".3"/>
+<ellipse cx="839" cy="123" rx="0.7" ry="0.7" fill="#76ebdb" opacity=".5"/>
+<linearGradient id="pages" x2="0.04" y2="1"><stop offset="0.000" stop-color="#cbe3ee"/><stop offset="0.333" stop-color="#fffde1"/><stop offset="0.667" stop-color="#fff3ce"/><stop offset="1.000" stop-color="#e7c69d"/></linearGradient>
+<linearGradient id="blue" x2="0.5" y2="1"><stop offset="0.000" stop-color="#9af2e5"/><stop offset="0.500" stop-color="#4ab9b9"/><stop offset="1.000" stop-color="#347291"/></linearGradient>
+<linearGradient id="coral" x2="1" y2="0.9"><stop offset="0.000" stop-color="#ffa383"/><stop offset="0.500" stop-color="#f87268"/><stop offset="1.000" stop-color="#a63b59"/></linearGradient>
+<linearGradient id="foil" x2="0.6" y2="1"><stop offset="0.000" stop-color="#fff08c"/><stop offset="0.500" stop-color="#ffbc59"/><stop offset="1.000" stop-color="#ffc063"/></linearGradient>
+<ellipse cx="662" cy="133" rx="152" ry="73" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".19"/>
+<ellipse cx="662" cy="133" rx="200" ry="94" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".16"/>
+<ellipse cx="662" cy="133" rx="248" ry="115" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".13"/>
+<ellipse cx="662" cy="133" rx="296" ry="136" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".10"/>
+<ellipse cx="662" cy="133" rx="344" ry="157" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".7"/>
+<ellipse cx="662" cy="133" rx="392" ry="178" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".4"/>
+<ellipse cx="662" cy="133" rx="440" ry="199" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".1"/>
+<ellipse cx="662" cy="133" rx="488" ry="220" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".-2"/>
+<ellipse cx="662" cy="133" rx="536" ry="241" fill="none" stroke="#a9f4ec" stroke-width="1.4" opacity=".-5"/>
+<path d="M163 154L309 78L389 122L465 72L565 120L644 86L722 147L859 76L890 97L943 41L975 70V154Z" fill="#2a4f70" />
+<path d="M129 154L302 106L396 136L520 114L554 136L591 105L753 160L804 135L960 92V154Z" fill="#1b3154" />
+<g transform="translate(384 51) rotate(-12) scale(1)" >
+<g class="float" style="animation-delay:-0.5s">
+<rect x="-45.5" y="-19" width="91" height="43" rx="10" fill="#14304b" opacity=".65"/>
+<rect x="-45.5" y="-22" width="91" height="42" rx="10" fill="#ffb47a" />
+<path d="M-13 18L-14 30L1 18Z" fill="#ffb47a" />
+<text x="0" y="7" fill="#672c42" font-size="23" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-weight="700" text-anchor="middle">Hola</text>
+</g>
+</g>
+<g transform="translate(617 35) rotate(2) scale(1)" >
+<g class="float" style="animation-delay:-2.7s">
+<rect x="-58" y="-19" width="116" height="43" rx="10" fill="#14304b" opacity=".65"/>
+<rect x="-58" y="-22" width="116" height="42" rx="10" fill="#abfff0" />
+<path d="M-13 18L-14 30L1 18Z" fill="#abfff0" />
+<text x="0" y="7" fill="#14495a" font-size="23" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-weight="700" text-anchor="middle">Bonjour</text>
+</g>
+</g>
+<g transform="translate(838 59) rotate(12) scale(1)" >
+<g class="float" style="animation-delay:-1.2s">
+<rect x="-46" y="-19" width="92" height="43" rx="10" fill="#14304b" opacity=".65"/>
+<rect x="-46" y="-22" width="92" height="42" rx="10" fill="#bfc2ff" />
+<path d="M-13 18L-14 30L1 18Z" fill="#bfc2ff" />
+<text x="0" y="7" fill="#393265" font-size="23" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-weight="700" text-anchor="middle">Hallo</text>
+</g>
+</g>
+<g transform="translate(625 92) rotate(0) scale(1)" >
+<ellipse cx="0" cy="51" rx="169" ry="9" fill="#0e203c" opacity=".6"/>
+<path d="M0 8Q-53 -16 -125 10L-146 49L-18 48Q0 69 18 48L146 49L125 10Q59 -16 0 8" fill="url(#blue)" />
+<path d="M0 2L-121 5L-138 41L-21 41Q0 58 21 41L138 41L121 5Z" fill="#d7bc97" />
+<g transform="scale(1 1)">
+<path d="M0 7Q44 -9 119 3L136 40Q56 27 0 48Z" fill="#fff2c6" />
+<path d="M0 5Q66 -13 113 -2L128 34Q49 25 0 46Z" fill="#d4d9be" />
+<path d="M0 7Q54 -21 107 -8L122 29Q63 20 0 44Z" fill="url(#pages)" />
+<path d="M16 9Q52 -4 96 0" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 16Q52 2 96 6" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 23Q52 8 96 12" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 30Q52 14 96 18" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 7Q26 -8 67 -11Q18 -8 0 44Z" fill="#c69d85" opacity=".35"/>
+</g>
+<g transform="scale(-1 1)">
+<path d="M0 7Q44 -9 119 3L136 40Q56 27 0 48Z" fill="#fff2c6" />
+<path d="M0 5Q66 -13 113 -2L128 34Q49 25 0 46Z" fill="#d4d9be" />
+<path d="M0 7Q54 -21 107 -8L122 29Q63 20 0 44Z" fill="url(#pages)" />
+<path d="M16 9Q52 -4 96 0" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 16Q52 2 96 6" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 23Q52 8 96 12" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 30Q52 14 96 18" fill="none" stroke="#c6a58b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 7Q26 -8 67 -11Q18 -8 0 44Z" fill="#c69d85" opacity=".35"/>
+</g>
+<path d="M51 -6Q67 -8 72 -8L86 53L74 47L67 58Z" fill="url(#coral)" />
+</g>
+<g transform="translate(912 92) rotate(30) scale(1)" >
+<rect x="-7" y="-60" width="14" height="86" rx="5" fill="#18223b" />
+<rect x="-3" y="-59" width="2" height="81" rx="1" fill="#4b7297" />
+<rect x="-8" y="-47" width="16" height="6" rx="1" fill="url(#foil)" />
+<path d="M-6 20H6L8 30L0 54L-8 30Z" fill="url(#foil)" />
+<path d="M0 33V50" fill="none" stroke="#98604c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="0" cy="32" rx="2" ry="2" fill="#6e4c50" />
+</g>
+<g transform="translate(254 44) rotate(0) scale(0.75)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-0.0s"/>
+</g>
+<g transform="translate(641 39) rotate(0) scale(0.73)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-3.4s"/>
+</g>
+<g transform="translate(773 76) rotate(0) scale(0.84)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-0.7s"/>
+</g>
+<g transform="translate(742 69) rotate(0) scale(0.55)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-2.5s"/>
+</g>
+<g transform="translate(888 27) rotate(0) scale(0.7)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-1.2s"/>
+</g>
+<g transform="translate(520 118) rotate(0) scale(1)" >
+<path d="M-7 0Q0 -1 0 -10Q1 -1 7 0Q0 1 0 10Q0 1 -7 0" fill="#ffe28c" class="tw" style="animation-delay:-1.4s"/>
+</g>
+</g>
+<rect x="0" y="0" width="1330" height="154" rx="0" fill="#10192e" opacity=".08"/>
+<g class="type-label">
+<rect x="39" y="37" width="25" height="5" rx="2.5" fill="#8cf5de" />
+<text x="76" y="46" fill="#8cf5de" font-size="21" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-weight="700" letter-spacing="1.35">MULTILINGUAL VOCABULARY</text>
+</g>
+<text x="36" y="113" fill="#fffdf9" font-size="55" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-weight="700" letter-spacing="-2" class="name">Lexora</text>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="28" viewBox="0 0 180 28" role="img" aria-label="Open Telegram bot">
+ <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08786f"/><stop offset="1" stop-color="#006360"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0h180v28H0Z"/>
+ <g transform="translate(8 5.5)"><path d="M1 7.5 15.7 1.8c.6-.2 1 .2.9.9L14 15.3c-.1.7-.5.8-1.1.4l-4-3-2 1.9c-.2.2-.5.3-.6.3l.3-4.1 7.4-6.6c.4-.4.1-.5-.3-.2l-9.2 5.8L1 8.7c-.8-.3-.8-.9 0-1.2Z" fill="#fff"/></g>
+ <text x="31" textLength="121" lengthAdjust="spacingAndGlyphs" y="14.6" dominant-baseline="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0">Open Telegram bot</text><path d="M161 18l8-8m-7 0h7v7" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

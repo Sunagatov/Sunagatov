@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="24" viewBox="0 0 40 24" aria-hidden="true">
+<defs>
+  <linearGradient id="tile" x1="0" y1=".93" x2="1" y2="0"><stop stop-color="#462696"/><stop offset=".55" stop-color="#7340c8"/><stop offset="1" stop-color="#a780ff"/></linearGradient>
+  <clipPath id="shape"><path d="M6 0H31Q35 0 34 4L29.6 19Q28.65 23 24.5 23H6Q0 23 0 17V6Q0 0 6 0Z"/></clipPath>
+</defs>
+<style>
+@keyframes shine{0%,76%{transform:translateX(-8px)}94%,100%{transform:translateX(54px)}}
+@media(prefers-reduced-motion:no-preference){.beam{animation:shine 8s ease-in-out infinite}}
+</style>
+<path fill="#a780ff" d="M37 1.5h2.75L34 20.75Q33.5 22.7 31.35 22.7h-.9Q31.3 21.65 32 19Z"/>
+<g clip-path="url(#shape)">
+ <rect width="35" height="23" fill="url(#tile)"/>
+ <path d="M0 15Q19 13 34 -1H0Z" fill="#fff" opacity=".09"/>
+ <path d="M0 21Q11.5 23 32 18V24H0Z" fill="#10102b" opacity=".13"/>
+ <path class="beam" transform="translate(-8 0)" fill="white" opacity=".25" d="M-2 0H5L-5 24H-12ZM8 0h2L0 24h-2Z"/>
+ <g stroke-linejoin="round" stroke-linecap="round" fill="white" stroke="white"><g transform="rotate(37 16 12)"><path d="M13 5V3.8A1.6 1.6 0 0 1 14.6 2.2h2.8A1.6 1.6 0 0 1 19 3.8V5ZM13 6.3h6v9h-6ZM13 16.6h6l-3 4.9Z" stroke="none"/></g><path d="M15.5 19.3H24" fill="none" stroke-width="1.55"/><path d="M10 4.1v4.4M7.8 6.3h4.4" stroke-width="1.35" stroke="#efe1ff"/></g>
+</g></svg>

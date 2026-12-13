@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="28" viewBox="0 0 111 28" role="img" aria-label="Visit site">
+ <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08786f"/><stop offset="1" stop-color="#006360"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0h111v28H0Z"/>
+ <g transform="translate(8 5.5)"><g stroke="#fff" fill="none" stroke-width="1.4"><circle cx="8.5" cy="8.5" r="7.25"/><ellipse cx="8.5" cy="8.5" rx="3.3" ry="7.25"/><path d="M1.5 8.5h14"/></g></g>
+ <text x="31" textLength="52" lengthAdjust="spacingAndGlyphs" y="14.6" dominant-baseline="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0">Visit site</text><path d="M92 18l8-8m-7 0h7v7" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

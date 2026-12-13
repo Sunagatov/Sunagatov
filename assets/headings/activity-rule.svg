@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="20" viewBox="0 0 1400 20" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+  <linearGradient id="ink"><stop stop-color="#045144"/><stop offset=".6" stop-color="#0a895b"/><stop offset="1" stop-color="#5fcf83"/></linearGradient>
+</defs>
+<style>
+ @media(max-width:660px) { .bar {transform:translate(0,5px) scaleY(1.75)} }
+ @media(max-width:425px) { .bar {transform:translate(0,1px) scaleY(2.25)} }
+</style>
+<g class="bar" transform="translate(0 11)">
+  <rect width="1400" height="8" rx="3" fill="#8799b0" opacity=".4"/>
+  <path d="M3 0H178L174 8H3Q0 8 0 5V3Q0 0 3 0Z M184 0H198L194 8H180Z" fill="url(#ink)"/>
+</g>
+</svg>

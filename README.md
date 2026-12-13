@@ -1,199 +1,111 @@
-<h2>Hi there, I'm Zufar Sunagatov! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230" alt="coding gif">
+# Hi, I’m Zufar Sunagatov ![Waving cat](assets/hello.svg)
 
-<p><em>
-  <strong>Senior / Lead Software Engineer</strong> · Java · Kotlin · Golang · 8+ years<br>
-  Backend · High-Load · Distributed Systems · Cloud (AWS / GCP) · AI Infrastructure<br>
-  🇬🇧 London, UK &nbsp;|&nbsp; 🏅 <strong>UK Global Talent</strong> (Tech Nation — Exceptional Talent)
-</em></p>
+**Senior / Lead Software Engineer** · London, UK 🇬🇧 · **[UK Global Talent](https://www.linkedin.com/posts/zufar-sunagatov_java-kotlin-backend-activity-7376228308562292736-_B82/)**
 
-<p align="left">
-  <a href="https://web.telegram.org/k/#@lucky_1uck"><img alt="Telegram" src="https://img.icons8.com/fluent/48/000000/telegram-app.png"/></a>
-  <a href="https://www.linkedin.com/in/zufar-sunagatov"><img alt="LinkedIn" src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-  <a href="https://twitter.com/zufar_sunagatov"><img alt="Twitter" src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-  <a href="https://www.instagram.com/lucky_1uck"><img alt="Instagram" src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-  <a href="https://www.tiktok.com/@alice_fitcher"><img alt="TikTok" src="https://img.icons8.com/color/48/000000/tiktok.png"/></a>
-  <a href="mailto:zufar.sunagatov@gmail.com"><img alt="Email" src="https://img.icons8.com/fluent/48/000000/gmail.png"/></a>
-  <a href="https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile"><img alt="Stack Overflow" src="https://img.icons8.com/color/48/000000/stackoverflow.png"/></a>
-</p>
+![A developer typing in London at dusk as a cat watches boats glide beneath Tower Bridge](assets/london.svg)
 
-<p>
-  <a href="https://github.com/Sunagatov">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Sunagatov?label=follow&style=social" height="25">
-  </a>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="220" height="62">
-  </a>
-</p>
+[![Buy me a coffee](assets/coffee.svg)](https://buymeacoffee.com/lucky_1uck)  [![Follow me on GitHub](assets/follow.svg)](https://github.com/Sunagatov)
 
----
+[![LinkedIn](https://img.icons8.com/fluent/40/000000/linkedin.png)](https://www.linkedin.com/in/zufar-sunagatov) [![Telegram](https://img.icons8.com/fluent/40/000000/telegram-app.png)](https://t.me/lucky_1uck) [![Email](https://img.icons8.com/fluent/40/000000/gmail.png)](mailto:zufar.sunagatov@gmail.com) [![Stack Overflow](https://img.icons8.com/color/40/000000/stackoverflow.png)](https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile) [![Twitter](https://img.icons8.com/fluent/40/000000/twitter.png)](https://twitter.com/zufar_sunagatov) [![Instagram](https://img.icons8.com/fluent/40/000000/instagram-new.png)](https://www.instagram.com/lucky_1uck) [![TikTok](https://img.icons8.com/color/40/000000/tiktok.png)](https://www.tiktok.com/@alice_fitcher)
 
-<h3>⚡ Impact at a Glance</h3>
+![](assets/headings/about-rule.svg)
 
-<table>
-  <tr>
-    <td align="center"><strong>8+</strong><br/>years of experience</td>
-    <td align="center"><strong>130+</strong><br/>cloud-native microservices shipped</td>
-    <td align="center"><strong>85%</strong><br/>latency reduction</td>
-    <td align="center"><strong>$50k/yr</strong><br/>saved in vendor costs</td>
-    <td align="center"><strong>1M+</strong><br/>end users served</td>
-  </tr>
-</table>
+## ![](assets/headings/about.svg) About Me
 
-<p><em>Full work history → <a href="https://www.linkedin.com/in/zufar-sunagatov">LinkedIn</a></em></p>
+### ⚡ Experience & Impact
 
----
+I build distributed systems in **Java, Kotlin and Go**. In **8+ years** as an engineer, I’ve helped ship **130+ microservices** and build products used by **1M+ people**. My work has included cutting latency by **85%** and saving **$50,000 a year** in vendor costs.
 
-<h3>🏆 Recognition & Credentials</h3>
+### 🛠️ Engineering Toolkit
 
-<ul style="line-height:2">
-  <li>🇬🇧 <a href="https://www.linkedin.com/posts/zufar-sunagatov_java-kotlin-backend-activity-7376228308562292736-_B82/"><strong style="font-size:1.1em">UK Global Talent</strong></a> — formally endorsed by Tech Nation / UK Government for exceptional contributions to the digital technology sector</li>
-  <li>🥇 <a href="https://drive.google.com/file/d/1mDOC2bG56DnVqMrn-ecNotkC-4wTL0co/view?usp=sharing"><strong style="font-size:1.1em">Top 1% Global Mentor</strong></a> on ADPList — 135+ sessions across mentees from 19 countries</li>
-  <li>📝 <a href="https://drive.google.com/file/d/1VuJsmTO2dgRXEVnf_uphZ9Kkz0q-Q_BK/view?usp=sharing"><strong style="font-size:1.1em">1st place Winner</strong></a> of the global DevOps Writing Conteston HackerNoon — $2,000 prize</li>
-  <li>🏅 <a href="https://drive.google.com/file/d/1Fv5gcJL5Vv8YQd50Irr-n5I9PPBRF_ur/view?usp=sharing"><strong style="font-size:1.1em">Top 2% Stack Overflow </strong></a> contributor (2023)</li>
-  <li>⚖️ <a href="https://drive.google.com/file/d/1-Dl7VE6eSl0lImziBnflDO1nLg6WMuAf/view?usp=sharing"><strong style="font-size:1.1em">Expert Jury Member</strong></a> at international hackathons KaiCode (Huawei) & Urbaton — evaluated 400+ repositories alongside engineers from Sber and Yandex</li>
-  <li>🎓 <strong style="font-size:1.1em">MSc Applied Mathematics & Informatics</strong>, Samara University — GPA 5.0/5.0, with Honors</li>
-</ul>
+**Backend frameworks** · Spring Boot, FastAPI  
+**Cloud and deployment** · AWS, GCP, Docker, Kubernetes, Terraform, Helm  
+**Messaging and APIs** · Kafka, RabbitMQ, gRPC, GraphQL  
+**Observability** · OpenTelemetry, Prometheus, Grafana, Jaeger  
+**AI infrastructure** · Retrieval-augmented generation and prompt engineering
 
----
+### 🤝 Mentoring & Community
 
-<h3>🚀 Open Source Projects</h3>
+I’ve mentored engineers through [ADPList](https://adplist.org/mentors/zufar-sunagatov), [City, University of London](https://drive.google.com/file/d/1BVdX7Waorg8aTbeNKh0TnnCNApq1RT5t/view?usp=sharing) and [Women in Tech](https://drive.google.com/file/d/107pJ6QrlxzhbH86k3N1hzOSOEtlFQRYT/view?usp=sharing).  
+I write about system design and run [ZufarExplainedIT](https://t.me/zufarexplained), a Telegram community of **930+ engineers**.
 
-<ul>
-  <li>
-  <p style="margin:0"><strong>⭐ Iced-Latte</strong> · 🚀 <a href="https://www.iced-latte.uk/"><strong>Live Demo</strong></a></p>
-  <p style="margin:0">
-    🔗 <a href="https://github.com/Sunagatov/Iced-Latte"><strong>GitHub Backend</strong></a> · <img src="https://img.shields.io/github/stars/Sunagatov/Iced-Latte?style=flat" alt="Stars"/><br/>
-    🔗 <a href="https://github.com/Sunagatov/Iced-Latte-Frontend"><strong>GitHub Frontend</strong></a> · <img src="https://img.shields.io/github/stars/Sunagatov/Iced-Latte-Frontend?style=flat" alt="Stars"/>
-  </p>
-  Open-source coffee marketplace with <strong>70+ contributors</strong>. Features GenAI agents for automated code reviews, content moderation, and LLM-driven sentiment analysis. (<a href="https://drive.google.com/file/d/1J7bs69RvkXGlALBrdOBX63DxEQQ5dg5k/view?usp=sharing">technical overview</a>)<br/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs%20%2F%20GenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  </li>
+[![Book a session](https://img.shields.io/badge/Book_a_session_%E2%86%97-087A70?style=flat-square)](https://adplist.org/mentors/zufar-sunagatov) [![Join the community](https://img.shields.io/badge/Join_the_community_%E2%86%97-176FA6?style=flat-square)](https://t.me/zufarexplained)
 
-  <li>
-  <p style="margin:0"><strong>Yulia-Lingo</strong> · <img src="https://img.shields.io/github/stars/Sunagatov/Yulia-Lingo?style=flat" alt="Stars"/> · 🔗 <a href="https://github.com/Sunagatov/Yulia-Lingo"><strong>GitHub</strong></a> · 🤖 <a href="https://web.telegram.org/k/#@yulia_lingo_bot"><strong>Try Bot</strong></a></p>
-  English Learning Telegram Bot.<br/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  </li>
+![](assets/headings/recognition-rule.svg)
 
-  <li>
-  <p style="margin:0"><strong>Festiva</strong> · <img src="https://img.shields.io/github/stars/Sunagatov/Festiva?style=flat" alt="Stars"/> · 🔗 <a href="https://github.com/Sunagatov/Festiva"><strong>GitHub</strong></a> · 🤖 <a href="https://web.telegram.org/k/#@festiva_birthday_bot"><strong>Try Bot</strong></a></p>
-  Java-based Telegram bot that helps users manage and receive reminders about birthdays.<br/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  </li>
+## ![](assets/headings/recognition.svg) Recognition & Credentials
 
-  <li>
-  <p style="margin:0"><strong>TIMETABLE.IS</strong> · <img src="https://img.shields.io/github/stars/Sunagatov/TIMETABLE.IS?style=flat" alt="Stars"/> · 🔗 <a href="https://github.com/Sunagatov/TIMETABLE.IS"><strong>GitHub</strong></a> · 🤖 <a href="https://web.telegram.org/k/#@ZUFAR_TIME_IS_BOT"><strong>Try Bot</strong></a></p>
-  Python Telegram bot for worldwide time zones. Get current time for any city and compare time differences across continents.<br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Asyncio-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  </li>
+- 🇬🇧 [**UK Global Talent**](https://www.linkedin.com/posts/zufar-sunagatov_java-kotlin-backend-activity-7376228308562292736-_B82/) — Tech Nation endorsement for Exceptional Talent in digital technology.
+- 🥇 [**Top 1% Global Mentor**](https://drive.google.com/file/d/1mDOC2bG56DnVqMrn-ecNotkC-4wTL0co/view?usp=sharing) on ADPList — 135+ sessions with mentees in 19 countries.
+- 📝 [**First place**](https://drive.google.com/file/d/1VuJsmTO2dgRXEVnf_uphZ9Kkz0q-Q_BK/view?usp=sharing) in HackerNoon’s global DevOps Writing Contest — $2,000 prize.
+- 🏅 [**Top 2% of Stack Overflow contributors**](https://drive.google.com/file/d/1Fv5gcJL5Vv8YQd50Irr-n5I9PPBRF_ur/view?usp=sharing) in 2023.
+- ⚖️ [**Expert jury member**](https://drive.google.com/file/d/1-Dl7VE6eSl0lImziBnflDO1nLg6WMuAf/view?usp=sharing) at the KaiCode (Huawei) and Urbaton international hackathons. I reviewed 400+ repositories alongside engineers from Sber and Yandex.
+- 🎓 **MSc in Applied Mathematics and Informatics**, Samara University — GPA 5.0/5.0, with honours.
 
-  <li>
-  <p style="margin:0"><strong>⭐ URL-Shortener</strong> · 🚀 <a href="http://116.203.197.65:3000/"><strong>Live Demo</strong></a></p>
-  <p style="margin:0">
-    🔗 <a href="https://github.com/Sunagatov/URL-Shortener"><strong>GitHub Backend</strong></a> · <img src="https://img.shields.io/github/stars/Sunagatov/URL-Shortener?style=flat" alt="Stars"/><br/>
-    🔗 <a href="https://github.com/Sunagatov/Shorty-URL-Frontend"><strong>GitHub Frontend</strong></a> · <img src="https://img.shields.io/github/stars/Sunagatov/Shorty-URL-Frontend?style=flat" alt="Stars"/>
-  </p>
-  High-performance URL shortening service with JWT authentication, caching, and rate limiting. Backend built with Kotlin + Spring Boot, frontend with React + TypeScript.<br/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Caffeine-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  </li>
-</ul>
+![](assets/headings/writing-rule.svg)
 
-<p><em>Also worked with: Terraform · Helm · Prometheus · Grafana · OpenTelemetry · Jaeger · gRPC · GraphQL · DynamoDB · Apache Hive · AWS SQS/SNS · RabbitMQ · Spring WebFlux · Testcontainers · RAG Pipelines · Prompt Engineering</em></p>
+## ![](assets/headings/writing.svg) Writing & Talks
+
+I write and speak in English and Russian about system design, DevOps and engineering careers.
+
+| Article or talk | Views | 1 block ≈ 5k |
+| --- | ---: | --- |
+| 📝 [Building a CI/CD pipeline on AWS](https://hackernoon.com/building-a-cicd-pipeline-with-aws-k8s-docker-ansible-git-github-apache-maven-and-jenkins) · [Sample app](https://github.com/Sunagatov/Hello) | **42k** | `████████▍` |
+| 📝 [Microservice decomposition patterns](https://hackernoon.com/microservice-architecture-patterns-part-1-decomposition-patterns) | **31k** | `██████▎` |
+| 📝 [Что значит «вариативный»?](https://skillbox.ru/media/design/variable-prostymi-slovami/) | **24k** | `████▊` |
+| 🎙️ [Coding and system design interview](https://www.youtube.com/watch?v=1oaaB1c-oiQ) | **15k+** | `███` |
+| 🎙️ [Who is a Java developer?](https://www.youtube.com/watch?v=SKgqIiapTxg) | **7k+** | `█▍` |
+| 🎙️ [Modern DevOps practices](https://www.youtube.com/watch?v=Ib3DCX3oing) | **3k+** | `▋` |
+| 🎙️ [Web 1.0, 2.0 and 3.0](https://www.youtube.com/watch?v=K-4h--tTA7E) | **1k+** | `▎` |
+
+*Approximate views on HackerNoon, Skillbox and YouTube.*
+
+![](assets/headings/projects-rule.svg)
+
+## ![](assets/headings/projects.svg) Projects
+
+| [![Festiva · Birthday reminders](assets/festiva.svg)](https://t.me/festiva_birthday_bot) |
+| :--- |
+| Set birthday reminders in your time zone with [@festiva_birthday_bot](https://t.me/festiva_birthday_bot) on Telegram. |
+| [![Open Festiva in Telegram](assets/links/telegram.svg)](https://t.me/festiva_birthday_bot) [![Festiva · GitHub Bot source and stars](https://img.shields.io/github/stars/Sunagatov/Festiva?style=for-the-badge&logo=github&label=Bot%20source%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Festiva) [![Festiva · feature documentation on GitHub](assets/links/docs.svg)](https://github.com/Sunagatov/Festiva/tree/master/docs/features) |
+| ![Java](https://img.shields.io/badge/Java-E18729?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4F842E?style=flat-square&logo=springboot&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-116149?style=flat-square&logo=mongodb&logoColor=white) ![Telegram API](https://img.shields.io/badge/Telegram_API-197BB4?style=flat-square&logo=telegram&logoColor=white) ![Caffeine](https://img.shields.io/badge/Caffeine-925632?style=flat-square) ![LangChain4j](https://img.shields.io/badge/LangChain4j-315969?style=flat-square) ![Kafka](https://img.shields.io/badge/Kafka-323044?style=flat-square&logo=apachekafka&logoColor=white) |
+| ![Maven](https://img.shields.io/badge/Maven-97344A?style=flat-square&logo=apachemaven&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-9F3540?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-427439?style=flat-square) ![Testcontainers](https://img.shields.io/badge/Testcontainers-225777?style=flat-square&logo=testcontainers&logoColor=white) ![Spring Actuator](https://img.shields.io/badge/Spring_Actuator-3D732F?style=flat-square&logo=springboot&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-435972?style=flat-square&logo=opentelemetry&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1264A4?style=flat-square&logo=docker&logoColor=white) |
 
 ---
 
-<h3>☕ Support my open-source projects</h3>
-
-<p>If you enjoy my projects, you can help support their development.</p>
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="220" height="62">
-  </a>
-</p>
+| [![Iced Latte · Coffee marketplace](assets/iced-latte.svg)](https://iced-latte.uk/) |
+| :--- |
+| Explore coffees, read reviews and try Stripe checkout in test mode at [iced-latte.uk](https://iced-latte.uk/). |
+| [![Visit Iced Latte website](assets/links/website.svg)](https://iced-latte.uk/) [![Iced-Latte · GitHub Backend and stars](https://img.shields.io/github/stars/Sunagatov/Iced-Latte?style=for-the-badge&logo=github&label=Backend%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Iced-Latte) [![Iced-Latte-Frontend · GitHub Frontend and stars](https://img.shields.io/github/stars/Sunagatov/Iced-Latte-Frontend?style=for-the-badge&logo=github&label=Frontend%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Iced-Latte-Frontend) [![Iced-Latte-QA · GitHub QA and stars](https://img.shields.io/github/stars/Sunagatov/Iced-Latte-QA?style=for-the-badge&logo=github&label=QA%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Iced-Latte-QA) [![Iced-Latte-Docs · GitHub Docs and stars](https://img.shields.io/github/stars/Sunagatov/Iced-Latte-Docs?style=for-the-badge&logo=github&label=Docs%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Iced-Latte-Docs) |
+| ![Java](https://img.shields.io/badge/Java-E18729?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4F842E?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B93226?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-323044?style=flat-square&logo=apachekafka&logoColor=white) ![Liquibase](https://img.shields.io/badge/Liquibase-31579B?style=flat-square&logo=liquibase&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-6453D8?style=flat-square&logo=stripe&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1264A4?style=flat-square&logo=docker&logoColor=white) |
+| ![Next.js](https://img.shields.io/badge/Next.js-242937?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-16648C?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-086E88?style=flat-square&logo=tailwindcss&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-704936?style=flat-square) ![Playwright](https://img.shields.io/badge/Playwright-306E45?style=flat-square&logo=playwright&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-24678D?style=flat-square&logo=pytest&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-29703C?style=flat-square&logo=selenium&logoColor=white) |
 
 ---
 
-<h3>👨🏫 Mentoring</h3>
-
-<ul>
-  <li>🥇 <strong>Top 1% Global Mentor</strong> on <a href="https://adplist.org/mentors/zufar-sunagatov">ADPList</a> — 135+ sessions, mentees from 19 countries</li>
-  <li>Industry Mentor at <strong>City, University of London</strong> (<a href="https://drive.google.com/file/d/1BVdX7Waorg8aTbeNKh0TnnCNApq1RT5t/view?usp=sharing">certificate</a>)</li>
-  <li>Mentor at <strong>Women In Tech</strong> (<a href="https://drive.google.com/file/d/107pJ6QrlxzhbH86k3N1hzOSOEtlFQRYT/view?usp=sharing">certificate</a>)</li>
-</ul>
-
----
-
-<h3>✍️ Technical Writing</h3>
-
-<ul>
-  <li><a href="https://hackernoon.com/building-a-cicd-pipeline-with-aws-k8s-docker-ansible-git-github-apache-maven-and-jenkins">Building a CI/CD Pipeline with AWS, K8S, Docker, Ansible, Git, Github, and Jenkins</a> — <strong>42k</strong> views · 🥇 <strong>1st place, HackerNoon DevOps Writing Contest</strong></li>
-  <li><a href="https://hackernoon.com/microservice-architecture-patterns-part-1-decomposition-patterns">Microservice Architecture Patterns: Decomposition Patterns</a> — <strong>31k</strong> views on HackerNoon</li>
-  <li><a href="https://skillbox.ru/media/design/variable-prostymi-slovami/">"Что значит «вариативный»?"</a> — <strong>24k</strong> views on Skillbox (Russian)</li>
-</ul>
+| [![Lexora · Multilingual vocabulary](assets/lexora.svg)](https://lexora.zuf.uk/) |
+| :--- |
+| Practise vocabulary in nine languages with a daily word mix at [lexora.zuf.uk](https://lexora.zuf.uk/). |
+| [![Visit Lexora website](assets/links/website.svg)](https://lexora.zuf.uk/) [![Lexora · GitHub Repo and stars](https://img.shields.io/github/stars/Sunagatov/Lexora?style=for-the-badge&logo=github&label=Repo%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/Lexora) [![Lexora · backend on GitHub](assets/links/backend.svg)](https://github.com/Sunagatov/Lexora/tree/development/backend) [![Lexora · frontend on GitHub](assets/links/frontend.svg)](https://github.com/Sunagatov/Lexora/tree/development/frontend) |
+| ![Python](https://img.shields.io/badge/Python-356890?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-087F70?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-923341?style=flat-square&logo=sqlalchemy&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-A31C58?style=flat-square&logo=pydantic&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-795647?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-24678D?style=flat-square&logo=pytest&logoColor=white) |
+| ![React](https://img.shields.io/badge/React-16648C?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-7352B8?style=flat-square&logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-BC3946?style=flat-square&logo=reactrouter&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-BF413A?style=flat-square&logo=reactquery&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-1E649C?style=flat-square&logo=capacitor&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-4F7027?style=flat-square&logo=vitest&logoColor=white) |
 
 ---
 
+| [![URL Shortener · Links and analytics](assets/shortener.svg)](https://zuf.uk/) |
+| :--- |
+| Create short links, set expiry dates and track clicks at [zuf.uk](https://zuf.uk/). |
+| [![Visit URL Shortener website](assets/links/website.svg)](https://zuf.uk/) [![URL-Shortener · GitHub Repo and stars](https://img.shields.io/github/stars/Sunagatov/URL-Shortener?style=for-the-badge&logo=github&label=Repo%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/URL-Shortener) [![URL-Shortener · backend on GitHub](assets/links/backend.svg)](https://github.com/Sunagatov/URL-Shortener/tree/development/backend) [![URL-Shortener · frontend on GitHub](assets/links/frontend.svg)](https://github.com/Sunagatov/URL-Shortener/tree/development/frontend) [![URL-Shortener-Frontend · GitHub Standalone UI and stars](https://img.shields.io/github/stars/Sunagatov/URL-Shortener-Frontend?style=for-the-badge&logo=github&label=Standalone%20UI%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/URL-Shortener-Frontend) [![URL-Shortener-QA · GitHub QA and stars](https://img.shields.io/github/stars/Sunagatov/URL-Shortener-QA?style=for-the-badge&logo=github&label=QA%20%E2%98%85&labelColor=252E40&color=425575)](https://github.com/Sunagatov/URL-Shortener-QA) |
+| ![Kotlin](https://img.shields.io/badge/Kotlin-754ABC?style=flat-square&logo=kotlin&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4F842E?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-38732D?style=flat-square&logo=springsecurity&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-116149?style=flat-square&logo=mongodb&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-457123?style=flat-square&logo=openapiinitiative&logoColor=white) ![Caffeine](https://img.shields.io/badge/Caffeine-925632?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-B33C21?style=flat-square&logo=prometheus&logoColor=white) |
+| ![React](https://img.shields.io/badge/React-16648C?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-7352B8?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-086E88?style=flat-square&logo=tailwindcss&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-345D9C?style=flat-square&logo=zod&logoColor=white) ![Recharts](https://img.shields.io/badge/Recharts-12756D?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-4F7027?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-306E45?style=flat-square&logo=playwright&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-24678D?style=flat-square&logo=pytest&logoColor=white) |
 
+[View all repositories](https://github.com/Sunagatov?tab=repositories)
 
+![](assets/headings/activity-rule.svg)
 
-<h3>🔭 Community & Knowledge Sharing</h3>
+## ![](assets/headings/activity.svg) GitHub Activity ![Profile views](https://komarev.com/ghpvc/?username=Sunagatov&label=Profile%20views&color=0e75b6&style=flat)
 
-<h4 style="color: white;">Telegram Tech Community — <a href="https://t.me/zufarexplained">#ZufarExplainedIT</a></h4>
-<ul>
-  <li>Founder of a <strong>930+ engineers</strong> community sharing insights on system design, high-load architectures, and backend engineering. (<a href="https://drive.google.com/file/d/1clAEb5uKmmIuAqse2r3LPxeh3iBq8305/view?usp=sharing">community info</a>)</li>
-</ul>
-
----
-
-<h3>🎤 Public Speaking</h3>
-
-<ul>
-  <li><a href="https://www.youtube.com/watch?v=1oaaB1c-oiQ">Coding and System Design Tech Interview with Zufar Sunagatov</a> — <strong>15k+</strong> views (Russian)</li>
-  <li><a href="https://www.youtube.com/watch?v=SKgqIiapTxg">Who is a Java Developer?</a> — <strong>7k+</strong> views (Russian)</li>
-  <li><a href="https://www.youtube.com/watch?v=Ib3DCX3oing">IT DevOps Podcast: Master New Age DevOps Practices</a> — <strong>3k+</strong> views (English)</li>
-  <li><a href="https://www.youtube.com/watch?v=K-4h--tTA7E">Web v1.0 vs Web v2.0 vs Web v3.0</a> — <strong>1k+</strong> views (English)</li>
-</ul>
+[![Stars, commits, pull requests and issues](https://github-readme-stats.vercel.app/api?username=Sunagatov&custom_title=Repository%20stats&show_icons=true&include_all_commits=true&hide=contribs&title_color=8BF2D5&text_color=F0F6FF&icon_color=8BF2D5&ring_color=FFBC76&bg_color=25,101C32,12374A&hide_border=true&border_radius=12&card_width=437&line_height=29)](https://github.com/Sunagatov?tab=repositories) [![Total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=Sunagatov&background=25,101C32,12374A&sideNums=F0F6FF&sideLabels=8BF2D5&currStreakNum=F0F6FF&currStreakLabel=FFBC76&ring=FFBC76&fire=FFBC76&dates=B9CDDE&stroke=345166&card_height=190&hide_border=true&border_radius=12&card_width=374&date_format=j%20M%5B%20Y%5D)](https://github.com/Sunagatov#js-contribution-activity-description)
 
 ---
 
-<p align="left"><img src="https://komarev.com/ghpvc/?username=Sunagatov&label=Profile%20views&color=0e75b6&style=flat" alt="Sunagatov" /></p>
-
-<p align="left">
-  <a href="https://github.com/Sunagatov">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Sunagatov&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true" alt="Zufar's GitHub Stats"/>
-    <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Sunagatov&theme=vision-friendly-dark" alt="Zufar's GitHub Commit Streak" />
-    <img src="https://github-profile-trophy.vercel.app/?username=Sunagatov&theme=onedark" alt="Zufar's GitHub Trophies" />
-  </a>
-</p>
+[Work history](https://www.linkedin.com/in/zufar-sunagatov) · [Email me](mailto:zufar.sunagatov@gmail.com)

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="40" viewBox="0 0 70 50" role="img" aria-label="A little waving cat">
+<title>Hello!</title>
+<style>
+@keyframes wave{0%,60%,100%{transform:rotate(0deg)}10%,30%,50%{transform:rotate(-28deg)}20%,40%{transform:rotate(17deg)}}
+@keyframes wink{0%,26%,36%,100%{transform:scaleY(1)}30%,33%{transform:scaleY(.07)}}
+@keyframes peek{0%,50%,100%{transform:translateY(0)}65%,85%{transform:translateY(5px)}}
+@keyframes star{0%,100%{opacity:0;transform:scale(.45)}32%,52%{opacity:1;transform:scale(1)}}
+.wave{animation:wave 3.8s ease-in-out infinite;transform-origin:48px 42px}
+.eye{animation:wink 3.8s ease-in-out infinite;transform-origin:34px 30px}
+.head{animation:peek 3.8s ease-in-out infinite}.star{animation:star 3.8s ease-in-out infinite;transform-origin:59px 10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g class="head">
+<path d="M8 42Q2 32 9 23L8 8Q9 4 21 15Q26 13 32 15Q44 3 45 9L44 23Q51 32 44 42Z" stroke="#648499" stroke-width="1.6" fill="#20243e"/>
+<path d="M11 13l6 4-5 4m30-8-6 4 5 4" fill="#ffad8b"/>
+<ellipse cx="13" cy="35" rx="4" ry="2" fill="#ff9176"/><ellipse cx="40" cy="35" rx="4" ry="2" fill="#ff9176"/>
+<ellipse cx="18" cy="29" rx="2.2" ry="3.7" fill="#fff6d8"/>
+<ellipse class="eye" cx="34" cy="29" rx="2.2" ry="3.7" fill="#fff6d8"/>
+<path d="M22 33q1 4 4 0q3 4 4 0" stroke="#fff5d3" stroke-width="1.7" fill="none"/>
+<path d="M24 31h4l-2 2Z" fill="#ff988a"/>
+</g>
+<path d="M2 42H60" fill="none" stroke="#698799" stroke-width="3"/>
+<path d="M10 41C10 33 22 33 22 41C22 50 10 50 10 41" stroke="#272842" stroke-width="2" fill="#ffbe82"/>
+<g class="wave"><path d="M40 42Q48 36 48 27C47 16 64 14 61 29Q60 40 54 43Q46 47 40 42" fill="#ffbe82" stroke="#272842" stroke-width="2.4"/>
+<path d="M51 31Q51 25 54 26Q59 26 58 31Q57 33 51 31" fill="#ea7453"/>
+<circle cx="52" cy="24" r="1.3" fill="#ea7453"/><circle cx="56" cy="23" r="1.3" fill="#ea7453"/><circle cx="59" cy="25" r="1" fill="#ea7453"/>
+</g>
+<path class="star" d="M59 1Q60 9 67 10Q60 11 59 19Q58 11 51 10Q58 9 59 1" fill="#ffb120"/>
+</g></svg>

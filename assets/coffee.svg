@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="72" viewBox="0 0 352 84" role="img" aria-label="Buy me a coffee">
+<title>Buy me a coffee</title>
+<style>
+@keyframes shine{0%,62%{transform:translateX(0)}85%,100%{transform:translateX(472px)}}
+@keyframes cheers{0%,11%,100%{transform:rotate(0)}3%{transform:rotate(-7deg)}7%{transform:rotate(5deg)}}
+@keyframes nudge{0%,44%,57%,100%{transform:translate(0,0)}51%{transform:translate(3px,-3px)}}
+@keyframes wisp{0%{opacity:.1;transform:translateY(3px)}45%{opacity:.85}100%{opacity:.1;transform:translateY(-3px)}}
+.shine{animation:shine 6s infinite ease-in-out}.cup{animation:cheers 5s infinite ease-in-out;transform-origin:46px 62px}.arrow{animation:nudge 4.5s ease-in-out infinite}
+.steam{animation:wisp 1.9s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#ffe752"/><stop offset=".5" stop-color="#ffdc00"/><stop offset="1" stop-color="#ffc72d"/></linearGradient>
+<clipPath id="edge"><rect y="1" x="1" width="350" height="76" rx="21"/></clipPath>
+</defs>
+<rect x="1" y="6" width="350" height="77" rx="21" fill="#e5960d"/>
+<rect x="1" y="1" width="350" height="76" rx="21" fill="url(#gold)" stroke="#ffcb13"/>
+<g clip-path="url(#edge)"><g class="shine" opacity=".48" fill="#fffce2"><path d="M-65 0h35l-36 79h-35Z"/><path d="M-22 0h9l-36 79h-9Z"/></g></g>
+<g stroke="#161328" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" class="cup">
+<path d="M26 33h34l-4 30q-13 4-26 0Z" fill="#fffaf1"/>
+<path d="M23 33l1-6h4l1-5h28l1 5h4l1 6Z" fill="#161328"/>
+<path d="M29 27h27" stroke="#ffdd00" stroke-width="1.6"/>
+<path d="M27 39h32l-2 16H29Z" fill="#161328"/>
+<path stroke="none" fill="#ffdb00" d="M43 53C27 42 41 40 43 45C46 40 59 42 43 53"/>
+<path class="steam" stroke-width="2.1" d="M39 18q-4-3 0-8m8 8q4-3 0-8"/>
+</g>
+<text x="77" y="50" fill="#161328" font-size="28" letter-spacing="-.6" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="750" textLength="213" lengthAdjust="spacingAndGlyphs">Buy me a coffee</text>
+<path class="arrow" d="M307 48l16-16m-15 0h15v15" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" stroke="#161328"/>
+</svg>
