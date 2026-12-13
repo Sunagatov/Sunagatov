@@ -102,9 +102,13 @@ I write and speak in English and Russian about system design, DevOps and enginee
 
 ![](assets/headings/activity-rule.svg)
 
-## ![](assets/headings/activity.svg) GitHub Activity ![Profile views](https://komarev.com/ghpvc/?username=Sunagatov&label=Profile%20views&color=0e75b6&style=flat)
+## ![](assets/headings/activity.svg) GitHub Activity
+
+![Profile views](https://komarev.com/ghpvc/?username=Sunagatov&label=Profile%20views&color=0e75b6&style=flat) [![GitHub followers](https://img.shields.io/github/followers/Sunagatov?label=Followers&color=06766F&style=flat&labelColor=263950)](https://github.com/Sunagatov?tab=followers) [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSunagatov&query=%24.public_repos&label=Public%20repos&color=285CA5&style=flat&labelColor=263950)](https://github.com/Sunagatov?tab=repositories) [![My public pull requests that were merged](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ASunagatov&label=PRs%20merged&color=148051&style=flat&labelColor=263950)](https://github.com/search?q=is%3Apr%20is%3Apublic%20is%3Amerged%20author%3ASunagatov&type=pullrequests) [![Public pull requests by others that I reviewed](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Apublic%20reviewed-by%3ASunagatov%20-author%3ASunagatov&label=PRs%20reviewed&color=7050AA&style=flat&labelColor=263950)](https://github.com/search?q=is%3Apr%20is%3Apublic%20reviewed-by%3ASunagatov%20-author%3ASunagatov&type=pullrequests)
 
 [![Stars, commits, pull requests and issues](https://github-readme-stats.vercel.app/api?username=Sunagatov&custom_title=Repository%20stats&show_icons=true&include_all_commits=true&hide=contribs&title_color=8BF2D5&text_color=F0F6FF&icon_color=8BF2D5&ring_color=FFBC76&bg_color=25,101C32,12374A&hide_border=true&border_radius=12&card_width=437&line_height=29)](https://github.com/Sunagatov?tab=repositories) [![Total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=Sunagatov&background=25,101C32,12374A&sideNums=F0F6FF&sideLabels=8BF2D5&currStreakNum=F0F6FF&currStreakLabel=FFBC76&ring=FFBC76&fire=FFBC76&dates=B9CDDE&stroke=345166&card_height=190&hide_border=true&border_radius=12&card_width=374&date_format=j%20M%5B%20Y%5D)](https://github.com/Sunagatov#js-contribution-activity-description)
+
+[![Daily GitHub contributions over the last 30 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sunagatov&custom_title=Daily%20contributions%20%C2%B7%20Last%2030%20days&days=30&height=260&radius=12&bg_color=101F35&color=C7DCEB&line=73E8CF&point=FFBC76&area=true&area_color=26B3B5&hide_border=true&grid=false)](https://github.com/Sunagatov#js-contribution-activity-description)
 
 ---
 
