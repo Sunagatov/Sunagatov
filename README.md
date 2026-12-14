@@ -26,7 +26,8 @@ I build distributed systems in **Java, Kotlin and Go**. In **8+ years** as an en
 
 ### 🤝 Mentoring & Community
 
-I’ve mentored engineers through [ADPList](https://adplist.org/mentors/zufar-sunagatov), [City, University of London](https://drive.google.com/file/d/1BVdX7Waorg8aTbeNKh0TnnCNApq1RT5t/view?usp=sharing) and [Women in Tech](https://drive.google.com/file/d/107pJ6QrlxzhbH86k3N1hzOSOEtlFQRYT/view?usp=sharing).  
+I’ve mentored engineers through [ADPList](https://adplist.org/mentors/zufar-sunagatov), City, University of London and Women in Tech.
+
 I write about system design and run [ZufarExplainedIT](https://t.me/zufarexplained), a Telegram community of **930+ engineers**.
 
 [![Book a session](https://img.shields.io/badge/Book_a_session_%E2%86%97-087A70?style=flat-square)](https://adplist.org/mentors/zufar-sunagatov) [![Join the community](https://img.shields.io/badge/Join_the_community_%E2%86%97-176FA6?style=flat-square)](https://t.me/zufarexplained)
@@ -36,10 +37,10 @@ I write about system design and run [ZufarExplainedIT](https://t.me/zufarexplain
 ## ![](assets/headings/recognition.svg) Recognition & Credentials
 
 - 🇬🇧 [**UK Global Talent**](https://www.linkedin.com/posts/zufar-sunagatov_java-kotlin-backend-activity-7376228308562292736-_B82/) — Tech Nation endorsement for Exceptional Talent in digital technology.
-- 🥇 [**Top 1% Global Mentor**](https://drive.google.com/file/d/1mDOC2bG56DnVqMrn-ecNotkC-4wTL0co/view?usp=sharing) on ADPList — 135+ sessions with mentees in 19 countries.
-- 📝 [**First place**](https://drive.google.com/file/d/1VuJsmTO2dgRXEVnf_uphZ9Kkz0q-Q_BK/view?usp=sharing) in HackerNoon’s global DevOps Writing Contest — $2,000 prize.
-- 🏅 [**Top 2% of Stack Overflow contributors**](https://drive.google.com/file/d/1Fv5gcJL5Vv8YQd50Irr-n5I9PPBRF_ur/view?usp=sharing) in 2023.
-- ⚖️ [**Expert jury member**](https://drive.google.com/file/d/1-Dl7VE6eSl0lImziBnflDO1nLg6WMuAf/view?usp=sharing) at the KaiCode (Huawei) and Urbaton international hackathons. I reviewed 400+ repositories alongside engineers from Sber and Yandex.
+- 🥇 **Top 1% Global Mentor** on [ADPList](https://adplist.org/mentors/zufar-sunagatov) — 135+ sessions with mentees in 19 countries.
+- 📝 **First place** in HackerNoon’s global DevOps Writing Contest for my [AWS CI/CD tutorial](https://hackernoon.com/building-a-cicd-pipeline-with-aws-k8s-docker-ansible-git-github-apache-maven-and-jenkins) — $2,000 prize.
+- 🏅 **Top 2% of contributors** on [Stack Overflow](https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile) in 2023.
+- ⚖️ **Expert jury member** at the [KaiCode](https://www.kaicode.org/2024.html#jury) (Huawei) and Urbaton international hackathons. I reviewed 400+ repositories alongside engineers from Sber and Yandex.
 - 🎓 **MSc in Applied Mathematics and Informatics**, Samara University — GPA 5.0/5.0, with honours.
 
 ![](assets/headings/writing-rule.svg)
