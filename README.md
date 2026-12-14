@@ -6,7 +6,7 @@
 
 [![Buy me a coffee](assets/coffee.svg)](https://buymeacoffee.com/lucky_1uck)  [![Follow me on GitHub](assets/follow.svg)](#follow-on-github)
 
-[![LinkedIn](https://img.icons8.com/fluent/40/000000/linkedin.png)](https://www.linkedin.com/in/zufar-sunagatov) [![Telegram](https://img.icons8.com/fluent/40/000000/telegram-app.png)](https://t.me/lucky_1uck) [![Email](https://img.icons8.com/fluent/40/000000/gmail.png)](mailto:zufar.sunagatov@gmail.com) [![Stack Overflow](https://img.icons8.com/color/40/000000/stackoverflow.png)](https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile) [![Twitter](https://img.icons8.com/fluent/40/000000/twitter.png)](https://twitter.com/zufar_sunagatov) [![Instagram](https://img.icons8.com/fluent/40/000000/instagram-new.png)](https://www.instagram.com/lucky_1uck) [![TikTok](https://img.icons8.com/color/40/000000/tiktok.png)](https://www.tiktok.com/@alice_fitcher)
+[![LinkedIn](https://img.icons8.com/fluent/40/000000/linkedin.png)](https://www.linkedin.com/in/zufar-sunagatov) [![Telegram](https://img.icons8.com/fluent/40/000000/telegram-app.png)](https://t.me/lucky_1uck) [![Email](https://img.icons8.com/fluent/40/000000/gmail.png)](mailto:zufar.sunagatov@gmail.com) [![Stack Overflow](https://img.icons8.com/color/40/000000/stackoverflow.png)](https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile) [![X (formerly Twitter)](https://img.icons8.com/fluency/40/twitterx.png)](https://x.com/zufar_sunagatov) [![Instagram](https://img.icons8.com/fluent/40/000000/instagram-new.png)](https://www.instagram.com/lucky_1uck) [![TikTok](https://img.icons8.com/color/40/000000/tiktok.png)](https://www.tiktok.com/@alice_fitcher)
 
 ![](assets/headings/about-rule.svg)
 
