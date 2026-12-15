@@ -72,15 +72,34 @@ I write and speak in English and Russian about system design, DevOps and enginee
 
 ### 🧭 Pick a project
 
-| Project | What you can try | Source and releases |
+| Project | What you can try | Source | 🚀 Releases | 📦 Images |
+| --- | --- | --- | --- | --- |
+| ☕ [Iced Latte](https://iced-latte.uk/) | Browse the coffee catalogue and follow a cart through checkout. | [API](https://github.com/Sunagatov/Iced-Latte) · [Storefront](https://github.com/Sunagatov/Iced-Latte-Frontend) · [Docs](https://github.com/Sunagatov/Iced-Latte-Docs) | [API](https://github.com/Sunagatov/Iced-Latte/releases/latest) · [Web](https://github.com/Sunagatov/Iced-Latte-Frontend/releases/latest) | [API](https://github.com/users/Sunagatov/packages/container/package/iced-latte-backend) · [Web](https://github.com/users/Sunagatov/packages/container/package/iced-latte-frontend) |
+| 🧩 [Patterna](https://patterna.zuf.uk/) | Track algorithm practice and compare saved solutions in a personal library. | [Source](https://github.com/Sunagatov/Patterna) | [Latest](https://github.com/Sunagatov/Patterna/releases/latest) | [API](https://github.com/users/Sunagatov/packages/container/package/patterna-backend) · [Web](https://github.com/users/Sunagatov/packages/container/package/patterna-frontend) |
+| 🗓️ [Intervia](https://intervia.zuf.uk/) | Organise job applications, interview dates and feedback by company. | [Source](https://github.com/Sunagatov/Intervia) | [Latest](https://github.com/Sunagatov/Intervia/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/intervia) |
+| 📚 [Lexora](https://lexora.zuf.uk/) | Build a multilingual vocabulary library and practise with Daily Word Mix. | [Source](https://github.com/Sunagatov/Lexora) | [Latest](https://github.com/Sunagatov/Lexora/releases/latest) | [API](https://github.com/users/Sunagatov/packages/container/package/lexora-backend) · [Web](https://github.com/users/Sunagatov/packages/container/package/lexora-frontend) |
+| 🔗 [URL Shortener](https://zuf.uk/) | Create a custom short link and see how often it gets used. | [Source](https://github.com/Sunagatov/URL-Shortener) | [Latest](https://github.com/Sunagatov/URL-Shortener/releases/latest) | [API](https://github.com/users/Sunagatov/packages/container/package/url-shortener-backend) · [Web](https://github.com/users/Sunagatov/packages/container/package/url-shortener-frontend) |
+| 🎂 [Festiva](https://t.me/festiva_birthday_bot) | Set birthday reminders in Telegram for your time zone. | [Source](https://github.com/Sunagatov/Festiva) | [Latest](https://github.com/Sunagatov/Festiva/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/festiva) |
+| 🇬🇧 [Yulia Lingo](https://t.me/yulia_lingo_bot) | Practise irregular verbs and keep a personal word list in Telegram. | [Source](https://github.com/Sunagatov/Yulia-Lingo) | [Latest](https://github.com/Sunagatov/Yulia-Lingo/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/yulia-lingo) |
+
+<details>
+<summary>🧰 More project releases and downloads</summary>
+
+| Project | Download | Container |
 | --- | --- | --- |
-| ☕ [Iced Latte](https://iced-latte.uk/) | Browse the coffee catalogue and follow a cart through checkout. | [API](https://github.com/Sunagatov/Iced-Latte) · [Storefront](https://github.com/Sunagatov/Iced-Latte-Frontend) · [Docs](https://github.com/Sunagatov/Iced-Latte-Docs) |
-| 🧩 [Patterna](https://patterna.zuf.uk/) | Track algorithm practice and compare saved solutions in a personal library. | [Source](https://github.com/Sunagatov/Patterna) · [Release](https://github.com/Sunagatov/Patterna/releases/latest) |
-| 🗓️ [Intervia](https://intervia.zuf.uk/) | Organise job applications, interview dates and feedback by company. | [Source](https://github.com/Sunagatov/Intervia) · [Release](https://github.com/Sunagatov/Intervia/releases/latest) |
-| 📚 [Lexora](https://lexora.zuf.uk/) | Build a multilingual vocabulary library and practise with Daily Word Mix. | [Source](https://github.com/Sunagatov/Lexora) · [Release](https://github.com/Sunagatov/Lexora/releases/latest) |
-| 🔗 [URL Shortener](https://zuf.uk/) | Create a custom short link and see how often it gets used. | [Source](https://github.com/Sunagatov/URL-Shortener) · [Release](https://github.com/Sunagatov/URL-Shortener/releases/latest) |
-| 🎂 [Festiva](https://t.me/festiva_birthday_bot) | Set birthday reminders in Telegram for your time zone. | [Source](https://github.com/Sunagatov/Festiva) · [Release](https://github.com/Sunagatov/Festiva/releases/latest) |
-| 🇬🇧 [Yulia Lingo](https://t.me/yulia_lingo_bot) | Practise irregular verbs and keep a personal word list in Telegram. | [Source](https://github.com/Sunagatov/Yulia-Lingo) |
+| [Money Transfer](https://github.com/Sunagatov/MoneyTransfer) | [JAR](https://github.com/Sunagatov/MoneyTransfer/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/moneytransfer) |
+| [Pulse](https://github.com/Sunagatov/Pulse) | [JAR](https://github.com/Sunagatov/Pulse/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/pulse) |
+| [Distributed System](https://github.com/Sunagatov/distributed_system) | [JAR and Compose stack](https://github.com/Sunagatov/distributed_system/releases/latest) | [Customer](https://github.com/users/Sunagatov/packages/container/package/distributed-system-customer) · [Fraud](https://github.com/users/Sunagatov/packages/container/package/distributed-system-fraud) · [Notifications](https://github.com/users/Sunagatov/packages/container/package/distributed-system-notification) · [Eureka](https://github.com/users/Sunagatov/packages/container/package/distributed-system-eureka-server) |
+| [Hello](https://github.com/Sunagatov/Hello) | [JAR](https://github.com/Sunagatov/Hello/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/hello) |
+| [URL Shortener QA](https://github.com/Sunagatov/URL-Shortener-QA) | [Test runner](https://github.com/Sunagatov/URL-Shortener-QA/releases/latest) | [Image](https://github.com/users/Sunagatov/packages/container/package/url-shortener-qa) |
+| [Order Management System](https://github.com/Sunagatov/OrderManagementSystem) | [WAR](https://github.com/Sunagatov/OrderManagementSystem/releases/latest) | — |
+| [Request System](https://github.com/Sunagatov/RequestSystem) | [JAR](https://github.com/Sunagatov/RequestSystem/releases/latest) | — |
+| [Pizzeria](https://github.com/Sunagatov/Pizzeria) | [WAR](https://github.com/Sunagatov/Pizzeria/releases/latest) | — |
+| [Bulls and Cows](https://github.com/Sunagatov/Bulls_and_cows) | [WAR](https://github.com/Sunagatov/Bulls_and_cows/releases/latest) | — |
+| [TaskTracker](https://github.com/Sunagatov/TaskTracker) | [JAR](https://github.com/Sunagatov/TaskTracker/releases/latest) | — |
+| [Social Payment Parser](https://github.com/Sunagatov/SocialPaymentParcer) | [JAR](https://github.com/Sunagatov/SocialPaymentParcer/releases/latest) | — |
+
+</details>
 
 [📦 Browse my container packages](https://github.com/Sunagatov?tab=packages) · [🧩 Java interview exercises](https://github.com/Sunagatov/AlgoExpert.io) · [🛠️ CI/CD guides](https://github.com/Sunagatov/DevOps)
 
