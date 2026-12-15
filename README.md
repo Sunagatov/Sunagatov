@@ -4,7 +4,12 @@
 
 ![A developer typing in London at dusk as a cat watches boats glide beneath Tower Bridge](assets/london.svg)
 
-[![Buy me a coffee](assets/coffee.svg)](https://buymeacoffee.com/lucky_1uck)  [![Follow me on GitHub](assets/follow.svg)](#follow-on-github)
+<p align="center">
+  <a href="https://buymeacoffee.com/lucky_1uck">
+    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+  </a>
+  <a href="#follow-on-github"><img src="assets/follow.svg" alt="Follow me on GitHub"></a>
+</p>
 
 [![LinkedIn](https://img.icons8.com/fluent/40/000000/linkedin.png)](https://www.linkedin.com/in/zufar-sunagatov) [![Telegram](https://img.icons8.com/fluent/40/000000/telegram-app.png)](https://t.me/lucky_1uck) [![Email](https://img.icons8.com/fluent/40/000000/gmail.png)](mailto:zufar.sunagatov@gmail.com) [![Stack Overflow](https://img.icons8.com/color/40/000000/stackoverflow.png)](https://stackoverflow.com/users/13515974/zufar-sunagatov?tab=profile) [![X (formerly Twitter)](https://img.icons8.com/fluency/40/twitterx.png)](https://x.com/zufar_sunagatov) [![Instagram](https://img.icons8.com/fluent/40/000000/instagram-new.png)](https://www.instagram.com/lucky_1uck) [![TikTok](https://img.icons8.com/color/40/000000/tiktok.png)](https://www.tiktok.com/@alice_fitcher)
 
@@ -64,6 +69,24 @@ I write and speak in English and Russian about system design, DevOps and enginee
 ![](assets/headings/projects-rule.svg)
 
 ## ![](assets/headings/projects.svg) Projects
+
+### 🧭 Pick a project
+
+| Project | What you can try | Source and releases |
+| --- | --- | --- |
+| ☕ [Iced Latte](https://iced-latte.uk/) | Browse the coffee catalogue and follow a cart through checkout. | [API](https://github.com/Sunagatov/Iced-Latte) · [Storefront](https://github.com/Sunagatov/Iced-Latte-Frontend) · [Docs](https://github.com/Sunagatov/Iced-Latte-Docs) |
+| 🧩 [Patterna](https://patterna.zuf.uk/) | Track algorithm practice and compare saved solutions in a personal library. | [Source](https://github.com/Sunagatov/Patterna) · [Release](https://github.com/Sunagatov/Patterna/releases/latest) |
+| 🗓️ [Intervia](https://intervia.zuf.uk/) | Organise job applications, interview dates and feedback by company. | [Source](https://github.com/Sunagatov/Intervia) · [Release](https://github.com/Sunagatov/Intervia/releases/latest) |
+| 📚 [Lexora](https://lexora.zuf.uk/) | Build a multilingual vocabulary library and practise with Daily Word Mix. | [Source](https://github.com/Sunagatov/Lexora) · [Release](https://github.com/Sunagatov/Lexora/releases/latest) |
+| 🔗 [URL Shortener](https://zuf.uk/) | Create a custom short link and see how often it gets used. | [Source](https://github.com/Sunagatov/URL-Shortener) · [Release](https://github.com/Sunagatov/URL-Shortener/releases/latest) |
+| 🎂 [Festiva](https://t.me/festiva_birthday_bot) | Set birthday reminders in Telegram for your time zone. | [Source](https://github.com/Sunagatov/Festiva) · [Release](https://github.com/Sunagatov/Festiva/releases/latest) |
+| 🇬🇧 [Yulia Lingo](https://t.me/yulia_lingo_bot) | Practise irregular verbs and keep a personal word list in Telegram. | [Source](https://github.com/Sunagatov/Yulia-Lingo) |
+
+[📦 Browse my container packages](https://github.com/Sunagatov?tab=packages) · [🧩 Java interview exercises](https://github.com/Sunagatov/AlgoExpert.io) · [🛠️ CI/CD guides](https://github.com/Sunagatov/DevOps)
+
+Patterna and Lexora require owner sign-in. Their repositories include instructions for running your own instance.
+
+### 🔎 Project highlights
 
 | [![Festiva · Birthday reminders](assets/festiva.svg)](https://t.me/festiva_birthday_bot) |
 | :--- |
